@@ -3,7 +3,7 @@
 # registry.gutocarvalho.net/images/kuma-gate with tags X.Y.Z-BUILD (immutable, pin this one), X.Y.Z and latest.
 # Runs on the open group's runners (untagged jobs). The version is in the VERSION file.
 include:
-  - project: 'open/gcn/ci-templates'
+  - project: 'open/base/ci-templates'
     file: '/security.yml'
     ref: main
 stages: [security, test, build]
