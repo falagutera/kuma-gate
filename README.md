@@ -520,4 +520,4 @@ is upgraded, review [`policy.go`](policy.go) against its routes before deploying
 
 ## License
 
-AGPL-3.0-or-later. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
