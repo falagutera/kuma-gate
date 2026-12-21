@@ -31,8 +31,8 @@ Run it: copy `.env.example` and `config.example.yaml`, start a Kuma on 127.0.0.1
 | `version.go` | version `X.Y.Z-BUILD` from `VERSION` + CI build number; releases from `CHANGELOG.md` |
 | `internal/relnotes/` | copy of open/gcn/relnotes (update with its `sync.sh`, never by hand) |
 | `templates/` | `base.html` (head/foot), `error.html` (also the 403 with sign-out), `logout.html`, `notes.html` |
-| `assets/` | `style.css` (copy from open/gcn/ui, never edited here); served only at its exact path, the rest of `/assets/` is Kuma's |
-| `VISUAL.md` | the visual standard (copy from open/gcn/ui) |
+| `assets/` | `style.css` (copy from open/base/ui, never edited here); served only at its exact path, the rest of `/assets/` is Kuma's |
+| `VISUAL.md` | the visual standard (copy from open/base/ui) |
 | `harness_test.go` | test harness: a fake Kuma that records hits (and echoes websockets), a fake Mastodon, the config |
 | `gate_test.go` | every Kuma route without a session, public paths on every host, path tricks, allowlist, origin, cookies, forwarded headers, limits, redaction |
 | `ws_test.go` | websocket only with a session, outliving the server timeouts, closing when the session ends |
@@ -68,7 +68,7 @@ Run it: copy `.env.example` and `config.example.yaml`, start a Kuma on 127.0.0.1
 7. **Config only from env**, validated at start with a message that says what is expected.
    Secrets never in the repository, the image or the logs.
 8. **Container**: static binary, distroless nonroot (65532), read-only root, no capabilities.
-9. **The look is [VISUAL.md](VISUAL.md)**, from `open/gcn/ui`: `assets/style.css` and
+9. **The look is [VISUAL.md](VISUAL.md)**, from `open/base/ui`: `assets/style.css` and
    `VISUAL.md` are copies made by its `sync.sh` (never edit them here; app rules go in a second
    stylesheet) and its `check.sh` must pass. Light and dark, system fonts, header with the
    bubble, hero, cards, pills, the fixed footer, badges explained on the page. `KUMAGATE_FAMILY` (`bolha` yellow, `gcn` red) sets the accent;
@@ -100,7 +100,7 @@ Run it: copy `.env.example` and `config.example.yaml`, start a Kuma on 127.0.0.1
 ## Security checks
 
 CI runs `go vet`, the `gofmt` check, the tests and govulncheck in the test job, and the shared
-security stage from open/gcn/ci-templates: betterleaks, govulncheck and trivy block; gosec,
+security stage from open/base/ci-templates: betterleaks, govulncheck and trivy block; gosec,
 semgrep, hadolint, yamllint, shellcheck and poutine inform. Fix findings at the root; for a
 false positive use a narrow `#nosec G### -- reason`, never a broader exception. Before a
 release that touches sign-in, permissions, outbound requests or user content, also review it

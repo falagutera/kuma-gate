@@ -441,7 +441,7 @@ what it forwards.
 ## Testing and security
 
 **Every pipeline.** GitLab CI ([`.gitlab-ci.yml`](.gitlab-ci.yml), plus the shared security
-stage from `open/gcn/ci-templates`) runs on every push to `main` and on merge requests; the
+stage from `open/base/ci-templates`) runs on every push to `main` and on merge requests; the
 image is built and published only from `main`.
 
 - Blocking: `go vet`, `gofmt`, the tests, `govulncheck`, `betterleaks` (secrets), `trivy`.
