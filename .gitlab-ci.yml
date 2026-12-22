@@ -22,9 +22,9 @@ test:
 
 build:
   stage: build
-  image: docker:27
+  image: docker:29
   services:
-    - docker:27-dind
+    - docker:29-dind
   variables:
     DOCKER_TLS_CERTDIR: "/certs"
     IMAGE: registry.gutocarvalho.net/images/kuma-gate
