@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"gitlab.gutocarvalho.net/open/gcn/goweb/auth"
+	"gitlab.gutocarvalho.net/open/base/goweb/auth"
 	"gitlab.gutocarvalho.net/open/gcn/kuma-gate/internal/relnotes"
 )
 

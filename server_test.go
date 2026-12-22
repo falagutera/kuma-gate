@@ -183,11 +183,16 @@ func TestConfig(t *testing.T) {
 		t.Error("the admin host as a status host accepted")
 	}
 	t.Setenv("KUMAGATE_STATUS_HOSTS", "")
-	for _, admins := range []string{"[ana]", "[github:ana]", "[bolha:]"} {
+	for _, admins := range []string{"[ana]", "[github:ana]", `["bolha:"]`} {
 		writeConfig(t, opts{admins: admins}, "https://bolha.example")
 		if _, err := loadConfig(); err == nil || !strings.Contains(err.Error(), "gate.admins") {
 			t.Errorf("admins %s: %v", admins, err)
 		}
+	}
+	// unquoted, YAML reads "bolha:" as a mapping: refused as well
+	writeConfig(t, opts{admins: "[bolha:]"}, "https://bolha.example")
+	if _, err := loadConfig(); err == nil {
+		t.Error("a mapping in gate.admins accepted")
 	}
 	// a typo in the app's section stops the start too
 	path := writeConfig(t, opts{}, "https://bolha.example")

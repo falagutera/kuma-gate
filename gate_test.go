@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"gitlab.gutocarvalho.net/open/gcn/goweb/auth"
+	"gitlab.gutocarvalho.net/open/base/goweb/auth"
 )
 
 // Every SPA route of Kuma 2.5.12's src/router.js (children expanded) and every non-public

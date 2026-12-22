@@ -3,6 +3,11 @@
 All notable changes to kuma-gate. Versions follow [SemVer](https://semver.org/); images are
 published as `registry.gutocarvalho.net/images/kuma-gate:<version>-<build>`.
 
+## 0.1.2 — 2026-12-22
+
+- Signing out now ends the session on the server too: a copied cookie stops working.
+- The shared sign-in module and the libraries are current (goweb 0.35.0), with their security fixes. Go 1.27.
+
 ## 0.1.1 — 2026-11-23
 
 - On a status-only host, opening a page of the dashboard (a bookmark, Kuma's "Manage status

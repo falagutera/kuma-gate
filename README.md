@@ -271,7 +271,7 @@ Any OIDC provider (Authentik, Keycloak, GitLab, Google...) works the same way: a
 `type: oidc`, `issuer`, the client id/secret variables and `roles` mapped from a claim (`groups`
 by default), callback `<KUMAGATE_BASE_URL>/auth/callback`. See the commented example in
 [`config.example.yaml`](config.example.yaml) and the sign-in module's documentation,
-[goweb](https://gitlab.gutocarvalho.net/open/gcn/goweb#several-providers-yaml), for every field
+[goweb](https://gitlab.gutocarvalho.net/open/base/goweb#several-providers-yaml), for every field
 and the warning about group names people can create themselves.
 
 ### nginx

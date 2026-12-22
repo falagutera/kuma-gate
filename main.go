@@ -1,6 +1,6 @@
 // kuma-gate is an authenticating reverse proxy in front of Uptime Kuma. Kuma runs with
 // "Disable Auth" on and listens only on localhost; kuma-gate is the only way in. People sign
-// in with open/gcn/goweb (local accounts with TOTP, Mastodon, OIDC) and only then reach Kuma
+// in with open/base/goweb (local accounts with TOTP, Mastodon, OIDC) and only then reach Kuma
 // (HTTP and the socket.io websocket). Kuma's public parts (status pages, badges, push) pass
 // without a session. See README.md and docs/decisions/0002-kuma-disableauth-behind-the-gate.md.
 package main
@@ -24,7 +24,7 @@ import (
 	"syscall"
 	"time"
 
-	"gitlab.gutocarvalho.net/open/gcn/goweb/auth"
+	"gitlab.gutocarvalho.net/open/base/goweb/auth"
 	"go.yaml.in/yaml/v4"
 )
 
