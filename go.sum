@@ -16,8 +16,8 @@ github.com/ncruces/go-strftime v1.1.0 h1:vtPmPWMkb539RGV9WpWT9EwJGvrOCKvMNI4obWL
 github.com/ncruces/go-strftime v1.1.0/go.mod h1:yVaq7iwCN09vHRrKBrrflXT0M9tTMG2KmZ9Fj7xeG/g=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
-gitlab.gutocarvalho.net/open/base/goweb v0.35.0 h1:JyN2B7D+1NGeycA3tIUjHRaISv6mRcWR7W9jKSy+LcM=
-gitlab.gutocarvalho.net/open/base/goweb v0.35.0/go.mod h1:4QJe9mIBAsyj38ZX0f2d1gbXuOezDEoWicJiht/GBk0=
+gitlab.gutocarvalho.net/open/base/goweb v0.38.0 h1:aDq5s2WLhFkgIfNSDUfGBmUTPagBaRxa+MPmuv5PcSQ=
+gitlab.gutocarvalho.net/open/base/goweb v0.38.0/go.mod h1:4QJe9mIBAsyj38ZX0f2d1gbXuOezDEoWicJiht/GBk0=
 go.yaml.in/yaml/v4 v4.0.0 h1:/LG1pNO84Z4l603j/xMn69CcS5OYhMQ/f7l2LoQUGuw=
 go.yaml.in/yaml/v4 v4.0.0/go.mod h1:aZqd9kCMsGL7AuUv/m/PvWLdg5sjJsZ4oHDEnfPPfY0=
 golang.org/x/crypto v0.62.0 h1:fnfBGeDTM7ALeYoo88VbAksoKfWscObCOiUvImAbwZo=
